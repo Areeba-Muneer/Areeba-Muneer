@@ -1,5 +1,5 @@
 # 💫 About Me:
-Full Stack Developer | Graphic Designer | Digital Arabic Calligraphy Specialist | AI/ML  
+Full Stack Developer | Generative AI & LLMs | AI/ML | Arabic Calligrapher  
 
 
 ## 🌐 Socials:
